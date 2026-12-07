@@ -45,7 +45,8 @@ requirements:
     - python
     - setuptools
     - llvmdev 22.*          # abstract pin for static lib
-    - llvmdev ==22.1.8 root_64200_*_5  # concrete pin for static lib - bot should update
+    - llvmdev ==22.1.8 *_5  # [not unix]  # concrete pin for static lib - bot should update
+    - llvmdev ==22.1.8 root_64200_*_5  # [unix]  # concrete pin for static lib - bot should update
     - zlib
     - zstd
   run:
